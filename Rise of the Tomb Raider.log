@@ -1,0 +1,93 @@
+17:28:10:665 (00009212) > [Startup] Rise of the Tomb Raider
+17:28:10:665 (00009212) > [Startup] ==============
+17:28:10:665 (00009212) > [Startup] 
+17:28:10:665 (00009212) > [Startup] Build: v1.0 build 668.1_64
+17:28:10:665 (00009212) > [Startup] Unknown new Windows version, 10.0 (build 18362)
+17:28:10:665 (00009212) > [Startup] Game directory: C:\Users\User\Documents\Rise of the Tomb Raider\
+17:28:10:665 (00009212) > [Startup] 
+17:28:10:665 (00009212) > [Startup] Memory statistics:
+17:28:10:665 (00009212) > [Startup]   Total RAM = 5.7 GB (5814 MB)
+17:28:10:665 (00009212) > [Startup]   Avail RAM = 3.2 GB (3291 MB)
+17:28:10:665 (00009212) > [Startup]   Total virtual memory = 131072.0 GB (134217727 MB)
+17:28:10:665 (00009212) > [Startup]   Avail virtual memory = 131064.8 GB (134210300 MB)
+17:28:10:665 (00009212) > [Startup] 
+17:28:10:665 (00009212) > [NxApp] PreInit
+17:28:10:665 (00009212) > [Steam] Initializing.
+17:28:10:675 (00009212) > [Steam] Successfully initialized.
+17:28:10:675 (00009212) > [SwapChain] Initializing...
+17:28:10:675 (00009212) > [DXGI] Initializing...
+17:28:10:677 (00009212) > [DXGI] Successfully initialized.
+17:28:10:677 (00009212) > [Render] Enumerating adapters:
+17:28:10:677 (00009212) > [Render] 	Adapter 0:
+17:28:10:677 (00009212) > [Monitor] 		Description             : Intel(R) HD Graphics
+17:28:10:677 (00009212) > [Monitor] 		Vendor                  : Intel (8086)
+17:28:10:677 (00009212) > [Monitor] 		Device                  : 46
+17:28:10:677 (00009212) > [Monitor] 		Sub system              : 4871025
+17:28:10:677 (00009212) > [Monitor] 		Revision                : 2
+17:28:10:677 (00009212) > [Monitor] 		Dedicated Video Memory  : 0128 MB
+17:28:10:677 (00009212) > [Monitor] 		Dedicated System Memory : 0000 MB
+17:28:10:677 (00009212) > [Monitor] 		Shared System Memory    : 1632 MB
+17:28:10:677 (00009212) > [Monitor] 
+17:28:10:677 (00009212) > [Render] 	Adapter 1:
+17:28:10:677 (00009212) > [Monitor] 		Description             : Microsoft Basic Render Driver
+17:28:10:677 (00009212) > [Monitor] 		Vendor                  : Unknown (1414)
+17:28:10:677 (00009212) > [Monitor] 		Device                  : 8c
+17:28:10:677 (00009212) > [Monitor] 		Sub system              : 0
+17:28:10:677 (00009212) > [Monitor] 		Revision                : 0
+17:28:10:677 (00009212) > [Monitor] 		Dedicated Video Memory  : 0000 MB
+17:28:10:677 (00009212) > [Monitor] 		Dedicated System Memory : 0000 MB
+17:28:10:677 (00009212) > [Monitor] 		Shared System Memory    : 2907 MB
+17:28:10:677 (00009212) > [Monitor] 
+17:28:10:677 (00009212) > [Render] Enumerating monitors:
+17:28:10:677 (00009212) > [Render] 	Monitor 0: handle = 0000000000010001, aspect = 1.78
+17:28:10:677 (00009212) > [Render] 
+17:28:10:677 (00009212) > [NxApp] Failed to create Dummy D3D11CreateDevice
+17:28:10:677 (00009212) > [Render] Enumerating Display Modes:
+17:28:10:677 (00009212) > [Render] 	Monitor '1 (Intel(R) HD Graphics(1))' (0000000000010001):
+17:28:10:677 (00009212) > [Render] 		- Mode  0 :  800 x  600 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  1 :  800 x  600 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  2 : 1024 x  768 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  3 : 1024 x  768 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  4 : 1280 x  600 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  5 : 1280 x  600 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  6 : 1280 x  720 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  7 : 1280 x  720 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  8 : 1280 x  768 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode  9 : 1280 x  768 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode 10 : 1360 x  768 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode 11 : 1360 x  768 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 		- Mode 12 : 1366 x  768 @  60 Hz, stereo = 0, hdr = 0
+17:28:10:677 (00009212) > [Render] 
+17:28:10:677 (00009212) > [SwapChain] Successfully initialized.
+17:28:10:677 (00009212) > [NxApp] PreInit successful.
+17:28:10:685 (00009212) > [Main] Current directory: C:\Users\User\Desktop\Rise_Of_The_Tomb_Raider 2
+17:28:10:685 (00009212) > [Main] Working directory: C:\Users\User\Desktop\Rise_Of_The_Tomb_Raider 2
+17:28:10:695 (00009212) > [MultiCore] CPU count: logical = 4
+17:28:10:735 (00009212) > [Main] Steam Language: '(null)'
+17:28:10:735 (00009212) > [Main] Settings: Text Language: 'en-us' | VO Language: 'en-us' | Steam Game Language 'en-us'
+17:28:10:735 (00009212) > [Main] Using: Text Language: 'en-us' | VO Language: 'en-us'
+17:28:10:737 (00009212) > [NxApp] Failed to create Dummy D3D11CreateDevice
+17:28:10:745 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:845 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:845 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:845 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:861 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:861 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:861 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:861 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:861 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:877 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:877 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:892 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:892 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:892 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:16:892 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:24:084 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:24:084 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:32:922 (00009212) > [Validate Settings] Desktop settings (Resolution: 1366 x 768, Multi-monitor: off, Bezel correction: off)
+17:28:32:922 (00009212) > [D3D] Initializing...
+17:28:32:922 (00009212) > [D3D] Loaded d3d11.dll
+17:28:32:922 (00009212) > [D3D] Obtained D3D11CreateDevice address
+17:28:32:922 (00009212) > [D3D] Successfully initialized
+17:28:32:932 (00009212) > [D3D] Max supported feature level: 10.0
+17:28:32:932 (00009212) > [D3D] Max supported feature level is not adequate to run the game, aborting initialization
